@@ -1,5 +1,5 @@
 # AeroNet Dual-Fabric
-
+![AeroNet Dual-Fabric topology](screenshots/01-topology.png)
 **A Packet Tracer lab inspired by AFDX / ARINC 664 Part 7 concepts.** It uses standard simulated Ethernet features to explore segmentation and redundant paths; it is not an AFDX implementation, avionics system or flight-ready design.
 
 > **Status:** Student simulation. The topology, configuration and test results described here are Packet Tracer lab claims, not real-world aircraft-network validation. This README update did not re-run the simulation; reproduce tests in the project before relying on them.
